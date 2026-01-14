@@ -1,0 +1,21 @@
+Hey lady ok,
+
+For the tools, I used:
+- Python 3.x (main programming language)
+- NumPy (for data generation and numerical operations)
+- SciPy (for statistical tests - Kolmogorov-Smirnov test and Wasserstein distance)
+- Matplotlib (for creating all the visualizations/charts)
+- python-docx (for generating the Word document)
+
+For the data, I used SYNTHETIC DATA only - no real-world datasets. I generated all the data using NumPy random number generators:
+
+- Baseline dataset: 1,000 samples with 10 features, normal distribution (mean=0, standard deviation=1)
+- 8 different test scenarios with different types of drift (gradual drift, sudden drift, covariate shift, and a no-drift scenario for validation)
+- All data was generated with a fixed random seed (42) for reproducibility
+
+The statistical methods I implemented were:
+1. Kolmogorov-Smirnov test (KS test)
+2. Population Stability Index (PSI)
+3. Wasserstein distance (Earth Mover's Distance)
+
+Basically, it's a proof-of-concept experiment using synthetic data to test if lightweight statistical methods can detect drift accurately while using way less memory/resources compared to existing tools.
